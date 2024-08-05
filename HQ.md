@@ -36,6 +36,7 @@ CREATE TABLE crate.setting (
 	root_id varchar,
 	parent_id varchar,
 	tags jsonb,
+        name varchar,
 	detail jsonb,
 	CONSTRAINT setting_pk PRIMARY KEY (id)
 );
